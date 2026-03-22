@@ -1,0 +1,78 @@
+.message-input-form {
+    width: 100%;
+}
+
+.input-container {
+    display: flex;
+    align-items: flex-end;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: 0.5rem 0.5rem 0.5rem 1.25rem;
+    transition: var(--transition-fast);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02) inset;
+}
+
+.input-container:focus-within {
+    border-color: var(--color-primary-light);
+    box-shadow: 0 0 0 3px rgba(82, 183, 136, 0.2);
+}
+
+.input-container.disabled {
+    opacity: 0.6;
+    background-color: var(--color-surface-hover);
+}
+
+.chat-textarea {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    resize: none;
+    font-size: 1rem;
+    color: var(--color-text);
+    padding: 0.65rem 0;
+    max-height: 120px;
+    overflow-y: auto;
+    line-height: 1.5;
+}
+
+.chat-textarea::placeholder {
+    color: var(--color-text-muted);
+    opacity: 0.7;
+}
+
+.send-button {
+    background-color: var(--color-primary);
+    color: white;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-left: 0.5rem;
+    transition: var(--transition-fast);
+    box-shadow: var(--shadow-sm);
+}
+
+.send-button svg {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-right: 0.1rem;
+    /* Visual balance for the specific icon */
+}
+
+.send-button:not(:disabled):hover {
+    background-color: var(--color-primary-dark);
+    transform: scale(1.05);
+    box-shadow: var(--shadow-md);
+}
+
+.send-button:disabled {
+    background-color: var(--color-surface-hover);
+    color: var(--color-text-muted);
+    cursor: not-allowed;
+    box-shadow: none;
+}

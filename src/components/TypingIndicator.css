@@ -1,0 +1,45 @@
+.typing-container {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+    width: 100%;
+}
+
+.typing-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-sm);
+}
+
+.typing-bubble {
+    background-color: var(--color-surface);
+    padding: 1rem 1.25rem;
+    border-radius: var(--radius-lg);
+    border-top-left-radius: 0.2rem;
+    border: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    box-shadow: var(--shadow-sm);
+    width: fit-content;
+    height: 44px;
+    /* match approximate height of a single line message */
+}
+
+.typing-dot {
+    width: 6px;
+    height: 6px;
+    background-color: var(--color-primary-light);
+    border-radius: 50%;
+    opacity: 0.7;
+}
+
+/* Note: The typing-dot animation is defined in globals.css as it's a structural keyframe */

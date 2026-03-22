@@ -1,0 +1,53 @@
+.error-container {
+    display: flex;
+    gap: 1rem;
+    background-color: #fff1f2;
+    border: 1px solid #fecdd3;
+    padding: 1.25rem;
+    border-radius: var(--radius-md);
+    margin-top: 0.5rem;
+    max-width: 80%;
+}
+
+.error-icon {
+    font-size: 1.75rem;
+    background: white;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-sm);
+}
+
+.error-content h4 {
+    color: #be123c;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.error-content p {
+    color: #881337;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 0.75rem;
+}
+
+.retry-btn {
+    background-color: white;
+    color: #be123c;
+    border: 1px solid #fda4af;
+    padding: 0.35rem 0.85rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: var(--transition-fast);
+}
+
+.retry-btn:hover {
+    background-color: #ffe4e6;
+    border-color: #fb7185;
+}
